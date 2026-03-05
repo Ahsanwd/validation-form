@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Advanced Form Pro</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body id="body" class="bg-gray-100 min-h-screen flex justify-center items-center">
+
+<div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md transition-all duration-500">
+
+<div class="flex justify-between mb-4">
+
+<h2 class="text-xl font-bold">Registration</h2>
+
+<button onclick="toggleDark()" class="bg-gray-800 text-white px-3 py-1 rounded">
+Mode
+</button>
+
+</div>
+
+<!-- Progress -->
+<div class="w-full bg-gray-200 h-3 rounded mb-6">
+<div id="progress" class="bg-blue-500 h-3 rounded transition-all duration-500" style="width:33%"></div>
+</div>
+
+<form id="form">
+
+<!-- Step 1 -->
+<div class="step transition-all duration-500">
+
+<input id="name" class="border p-2 w-full mb-3 rounded" placeholder="Full Name">
+
+<input id="email" class="border p-2 w-full mb-3 rounded" placeholder="Email">
+
+<button type="button" onclick="nextStep()" class="bg-blue-500 text-white w-full py-2 rounded">
+Next
+</button>
+
+</div>
+
+<!-- Step 2 -->
+<div class="step hidden transition-all duration-500">
+
+<input id="phone" class="border p-2 w-full mb-3 rounded" placeholder="Phone">
+
+<select id="role" class="border p-2 w-full mb-3 rounded">
+<option value="">Select Role</option>
+<option>Student</option>
+<option>Professional</option>
+</select>
+
+<div id="companyBox" class="hidden">
+<input id="company" class="border p-2 w-full mb-3 rounded" placeholder="Company / Institute">
+</div>
+
+<div class="flex gap-2">
+
+<button type="button" onclick="prevStep()" class="bg-gray-400 text-white w-1/2 py-2 rounded">
+Back
+</button>
+
+<button type="button" onclick="nextStep()" class="bg-blue-500 text-white w-1/2 py-2 rounded">
+Next
+</button>
+
+</div>
+
+</div>
+
+<!-- Step 3 -->
+<div class="step hidden transition-all duration-500">
+
+<input type="password" id="password" class="border p-2 w-full mb-2 rounded" placeholder="Password">
+
+<div class="w-full bg-gray-200 h-2 rounded mb-3">
+<div id="strength" class="h-2 rounded"></div>
+</div>
+
+<button class="bg-green-500 text-white w-full py-2 rounded">
+Submit
+</button>
+
+</div>
+
+</form>
+
+<p id="success" class="text-green-600 mt-3"></p>
+
+<a href="dashboard.html" class="text-blue-500 text-sm block mt-4 text-center">
+Go to Dashboard
+</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
